@@ -64,7 +64,7 @@ const HeroAnimation = () => {
       <img
         src="/bg.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
+        className="absolute inset-x-0 top-0 w-full h-auto"
         aria-hidden="true"
       />
       
@@ -73,7 +73,7 @@ const HeroAnimation = () => {
         ref={waveRef}
         src="/wave.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
+        className="absolute inset-x-0 top-0 w-full h-auto"
         aria-hidden="true"
       />
       
@@ -82,7 +82,7 @@ const HeroAnimation = () => {
         ref={cloudRef}
         src="/cloud.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
+        className="absolute inset-x-0 top-0 w-full h-auto"
         aria-hidden="true"
       />
       
@@ -91,7 +91,7 @@ const HeroAnimation = () => {
         ref={seagullRef}
         src="/seagull.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
+        className="absolute inset-x-0 top-0 w-full h-auto"
         aria-hidden="true"
       />
 
@@ -99,7 +99,7 @@ const HeroAnimation = () => {
       <img
         src="/top.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
+        className="absolute inset-x-0 top-0 w-full h-auto"
         aria-hidden="true"
       />
     </div>
@@ -109,7 +109,7 @@ const HeroAnimation = () => {
 
 const HeroSection = () => {
   return (
-    <div className="hero-section relative h-[100svh] sm:h-[calc(100vh-5rem)] overflow-hidden bg-white">
+    <div className="hero-section relative aspect-[16/9] w-full overflow-hidden bg-white">
       <HeroAnimation />
     </div>
   );
