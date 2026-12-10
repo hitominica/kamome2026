@@ -135,8 +135,11 @@ const FloatingHeader = () => {
     <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-20"> {/* 高さを明示的に指定 */}
       <div className="bg-white shadow-md h-full">
         <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
-          <div className={`h-full flex items-center -ml-2 sm:ml-0 transition-opacity duration-300 ${
-    showLogo ? 'opacity-100' : 'opacity-0}`}>
+          <div
+  className={`h-full flex items-center -ml-2 sm:ml-0 transition-opacity duration-300 ${
+    showLogo ? 'opacity-100' : 'opacity-0'
+  }`}
+>
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
               alt="かもめ会議 ロゴ"
