@@ -109,7 +109,7 @@ const HeroAnimation = () => {
 
 const HeroSection = () => {
   return (
-    <div className="hero-section relative h-[calc(100vh-4rem)] sm:h-[calc(100vh-6rem)] overflow-hidden bg-white">
+    <div className="hero-section relative h-[100svh] sm:h-[calc(100vh-5rem)] overflow-hidden bg-white">
       <HeroAnimation />
     </div>
   );
