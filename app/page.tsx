@@ -64,7 +64,7 @@ const HeroAnimation = () => {
       <img
         src="/bg.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
         aria-hidden="true"
       />
       
@@ -73,7 +73,7 @@ const HeroAnimation = () => {
         ref={waveRef}
         src="/wave.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
         aria-hidden="true"
       />
       
@@ -82,7 +82,7 @@ const HeroAnimation = () => {
         ref={cloudRef}
         src="/cloud.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
         aria-hidden="true"
       />
       
@@ -91,7 +91,7 @@ const HeroAnimation = () => {
         ref={seagullRef}
         src="/seagull.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
         aria-hidden="true"
       />
 
@@ -99,7 +99,7 @@ const HeroAnimation = () => {
       <img
         src="/top.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 w-full h-full object-contain sm:object-contain"
         aria-hidden="true"
       />
     </div>
