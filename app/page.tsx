@@ -136,7 +136,7 @@ const FloatingHeader = () => {
       <div className="bg-white shadow-md h-full">
         <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
           <div
-  className={`h-full flex items-center -ml-2 sm:ml-0 transition-opacity duration-300 ${
+  className={`h-full flex items-center -ml-4 sm:ml-0 transition-opacity duration-300 ${
     showLogo ? 'opacity-100' : 'opacity-0'
   }`}
 >
