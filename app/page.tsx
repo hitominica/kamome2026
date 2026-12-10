@@ -132,16 +132,17 @@ const FloatingHeader = () => {
   }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-24"> {/* 高さを明示的に指定 */}
+    <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-20"> {/* 高さを明示的に指定 */}
       <div className="bg-white shadow-md h-full">
-        <div className="container mx-auto px-4 py-4 flex justify-between items-center max-w-6xl h-full">
+        <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
           <div className={`w-48 h-20 transition-opacity duration-300 ${showLogo ? 'opacity-100' : 'opacity-0'}`}>
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
-              alt="かもめ会議 2024 ロゴ"
+              alt="かもめ会議 ロゴ"
               width={192}
               height={80}
               priority
+              className="block h-auto w-48 object-contain"
             />
           </div>
           <nav>
@@ -412,7 +413,7 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen bg-[#79a7b6] text-[#545454] font-sans">
       <FloatingHeader />
-      <main className="mt-16 sm:mt-24">
+      <main className="mt-0 sm:mt-20">
         <HeroSection />
         <section id="about" className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
