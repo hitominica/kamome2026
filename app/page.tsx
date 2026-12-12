@@ -415,7 +415,7 @@ export default function LandingPage() {
       <FloatingHeader />
       <main className="mt-16 sm:mt-20">
         <HeroSection />
-        <section id="about" className="pt-10 pb-12 md:pt-16 md:pb-20 bg-white">
+        <section id="about" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">ABOUT</h2>
             <div className="mb-3 md:mb-8">
