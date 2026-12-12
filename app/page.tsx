@@ -581,12 +581,28 @@ export default function LandingPage() {
                   <Flag className="mr-2" />
                   アーカイブ
                 </h3>
-                <a href="https://kamome2024.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block text-blue-600 hover:underline mb-2">
-                  かもめ会議2024
-                </a>
+                <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
+                  <Image src="/archive2024.png"
+                    alt="かもめ会議2024"
+                    width={120}
+                    height={80}
+                    className="w-28 h-20 object-cover rounded-lg"/>
+                  <div>
+                    <p className="font-bold mb-1">開催日時：2024年11月10日（日）</p>
+                    <a href="https://kamome2024.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-blue-600 hover:underline mb-2">
+                      かもめ会議2024
+                    </a>
+                <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
+                  <Image src="/archive2025.png"
+                    alt="かもめ会議2025"
+                    width={120}
+                    height={80}
+                    className="w-28 h-20 object-cover rounded-lg"/>
+                  <div>
+                    <p className="font-bold mb-1">開催日時：2025年10月19日（日）</p>
                 <a href="https://kamome202510.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
