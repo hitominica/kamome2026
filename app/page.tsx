@@ -587,7 +587,7 @@ export default function LandingPage() {
                     alt="かもめ会議2024"
                     width={240}
                     height={160}
-                    className="w-48 h-36 sm:w-44 sm:h-32 object-cover rounded-lg"/>
+                    className="w-64 h-auto sm:w-44 object-contain rounded-lg"/>
                   <div>
                     <p className="font-bold mb-1">開催日時：2024年11月10日（日）</p>
                     <a href="https://kamome2024.vercel.app"
@@ -603,7 +603,7 @@ export default function LandingPage() {
                     alt="かもめ会議2025"
                     width={240}
                     height={160}
-                    className="w-48 h-36 sm:w-44 sm:h-32 object-cover rounded-lg"/>
+                    className="w-64 h-auto sm:w-44 object-contain rounded-lg"/>
                   <div>
                     <p className="font-bold mb-1">開催日時：2025年10月19日（日）</p>
                     <a href="https://kamome202510.vercel.app"
