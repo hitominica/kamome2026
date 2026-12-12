@@ -419,18 +419,18 @@ export default function LandingPage() {
       <FloatingHeader />
       <main className="mt-16 sm:mt-20">
         <HeroSection />
-        <section id="about" className="py-20 bg-white">
+        <section id="about" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">ABOUT</h2>
             <div className="mb-8">
-              <h3 className="text-2xl md:text-3xl font-bold text-[#79a7b6] text-center mb-4 md:mb-6">
+              <h3 className="text-2xl md:text-3xl font-bold text-[#79a7b6] text-center leading-relaxed mb-4 md:mb-6">
                 参加者全員が1歩踏み出す<br className="md:hidden" />きっかけを、ヨコハマから
               </h3>
             </div>
-            <p className="text-base md:text-lg mb-4 md:mb-6">
+            <p className="text-base md:text-lg leading-relaxed mb-4 md:mb-6">
               かもめ会議とはグロービス経営大学院の公認クラブであるグロービス横浜活性化クラブ(GYAC)が主催する、単科生・本科生・卒業生のためのビジネスカンファレンスです。
             </p>
-            <ul className="list-disc pl-6 mb-4 md:mb-6 space-y-2">
+            <ul className="list-disc pl-6 leading-relaxed mb-4 md:mb-6 space-y-2">
               <li><strong>起業家精神の真髄に触れる：</strong> 横浜ゆかりの起業家たちが、失敗を恐れず挑戦する勇気をリアルな体験とともに伝授。</li>
               <li><strong>社会課題へのアプローチを学ぶ：</strong> 未病対策やサーキュラーエコノミーなど、今注目の分野で活躍する実務者から最前線の取り組みを聞く。</li>
               <li><strong>未来を創る仲間と出会う：</strong> 「ヨコハマ未来創造会議」のような、次世代を担う若者たちの斬新な発想に触れ、刺激を得る。</li>
@@ -442,7 +442,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="timetable" className="py-20 bg-[#f4f4f4]">
+        <section id="timetable" className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">TIME TABLE</h2>
             <div className="space-y-4 relative">
@@ -481,7 +481,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="registration" className="py-20 bg-white">
+        <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
@@ -522,7 +522,7 @@ export default function LandingPage() {
 
           </section>
 
-        <section className="py-20 bg-[#f4f4f4]">
+        <section className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">開催概要</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
