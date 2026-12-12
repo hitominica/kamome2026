@@ -518,13 +518,13 @@ export default function LandingPage() {
                 <a href="https://peatix.com"
                  target="_blank"
                  rel="noopener noreferrer"
-                className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-8 sm:px-8 py-4 rounded hover:opacity-50">
+                className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-7 sm:px-8 py-3 rounded hover:opacity-50">
                   チケット購入
                 </a>
                 <a href="https://drive.google.com"
                  target="_blank"
                  rel="noopener noreferrer"
-                className="bg-[#ffde59] text-[#545454] text-2xl md:text-3xl font-bold px-8 py-4 rounded hover:opacity-50">
+                className="bg-[#ffde59] text-[#545454] text-2xl md:text-3xl font-bold px-8 py-3 rounded hover:opacity-50">
                   セッション申し込み
                 </a>
               </div>
