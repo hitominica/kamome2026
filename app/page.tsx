@@ -109,7 +109,7 @@ const HeroAnimation = () => {
 
 const HeroSection = () => {
   return (
-    <div className="hero-section relative mx-auto aspect-[9/7] md:aspect-auto h-auto md:h-[500x] w-full overflow-hidden bg-white">
+    <div className="hero-section relative mx-auto aspect-[9/7] md:aspect-auto h-auto md:h-[500x] w-full max-w-[1000px] overflow-hidden bg-white">
       <HeroAnimation />
     </div>
   );
