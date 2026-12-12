@@ -322,7 +322,7 @@ const schedule = [
   { startTime: '16:30', endTime: '16:45', event: '休憩', type: 'simple' }, 
   { startTime: '16:45', endTime: '17:15', event: 'クロージング /\nディスカッション', type: 'simple' }, 
   { startTime: '17:15', endTime: '18:00', event: '終了（移動）', type: 'simple' }, 
-  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト（懇親会）\n※希望者のみ', type: 'simple' }
+  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト (懇親会)\n※希望者のみ', type: 'simple' }
 ];
 
 type Speaker = {
@@ -519,13 +519,13 @@ export default function LandingPage() {
                  target="_blank"
                  rel="noopener noreferrer"
                 className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-6 sm:py-3 rounded hover:opacity-50">
-                  チケット購入
+                  チケットを購入する
                 </a>
                 <a href="https://drive.google.com"
                  target="_blank"
                  rel="noopener noreferrer"
                 className="bg-[#ffde59] text-[#545454] text-2xl md:text-3xl px-8 py-3 rounded hover:opacity-50">
-                  セッション申し込み
+                  セッションを申し込む
                 </a>
               </div>
             </div>
