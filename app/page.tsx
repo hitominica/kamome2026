@@ -575,6 +575,20 @@ export default function LandingPage() {
                 </a>
               </div>
             </div>
+            <div className="grid grid-cols-1 gap-8">
+              <div className="bg-white p-6 rounded-lg shadow-md">
+                <h3 className="text-xl font-bold mb-4 flex items-center">
+                  <User className="mr-2" />
+                  アーカイブ
+                </h3>
+                <a href="https://kamome2024.vercel.app" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
+                  かもめ会議2024
+                </a>
+                <a href="https://kamome202510.vercel.app" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
+                  かもめ会議2025
+                </a>
+              </div>
+            </div>
           </div>
         </section>
       </main>
