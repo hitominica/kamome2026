@@ -34,11 +34,11 @@ const HeroAnimation = () => {
       if (!waveRef.current) return;
       waveRef.current.animate([
         // フェードインと共に奥から始まる
-        { opacity: 0, transform: 'scale(0.9) translateY(20px)' },
+        { opacity: 0, transform: 'scale(0.9) translateY(40px)' },
         // 完全に見えて手前に
-        { opacity: 0.8, transform: 'scale(1) translateY(0px)' },
+        { opacity: 0.8, transform: 'scale(1) translateY(20px)' },
         // フェードアウトしながら更に手前に
-        { opacity: 0, transform: 'scale(1.1) translateY(-20px)' }
+        { opacity: 0, transform: 'scale(1.1) translateY(0px)' }
       ], {
         duration: 3000,
         iterations: Infinity,
