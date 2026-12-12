@@ -378,7 +378,7 @@ const EventPopup: React.FC<EventPopupProps> = ({ session, eventType, startTime, 
           </div>
         </DialogHeader>
         <div className="mt-4 bg-gray-100 p-4 rounded-lg">
-          <DialogTitle className="text-base sm:text-xl font-bold mb-4 whitespace-pre-line">{session.title}</DialogTitle>
+          <DialogTitle className="text-lg sm:text-xl font-bold mb-4 whitespace-pre-line">{session.title}</DialogTitle>
           {session.soldOut && (
             <p className="mb-4 text-red-500 font-bold">
               ※ こちらの分科会は満員につき締切となりました。ご了承ください。
