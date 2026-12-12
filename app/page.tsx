@@ -144,7 +144,7 @@ const FloatingHeader = () => {
               priority
             />
           </div>
-          <nav className="w-[210px] sm:w-[280px]">
+          <nav className="w-[180px] sm:w-[280px]">
             <ul className="flex space-x-6">
               <li><a href="#about" className="hover:text-[#ffde59]">ABOUT</a></li>
               <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
