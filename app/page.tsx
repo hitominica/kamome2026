@@ -423,11 +423,11 @@ export default function LandingPage() {
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">ABOUT</h2>
             <div className="mb-8">
-              <h3 className="text-3xl font-bold text-[#79a7b6] text-center mb-6">
+              <h3 className="text-2xl md:text-3xl font-bold text-[#79a7b6] text-center mb-6">
                 参加者全員が1歩踏み出すきっかけを、ヨコハマから
               </h3>
             </div>
-            <p className="text-lg mb-6">
+            <p className="text-base md:text-lg mb-6">
               かもめ会議とはグロービス経営大学院の公認クラブであるグロービス横浜活性化クラブ(GYAC)が主催する、単科生・本科生・卒業生のためのビジネスカンファレンスです。
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2">
@@ -436,7 +436,7 @@ export default function LandingPage() {
               <li><strong>未来を創る仲間と出会う：</strong> 「ヨコハマ未来創造会議」のような、次世代を担う若者たちの斬新な発想に触れ、刺激を得る。</li>
               <li><strong>意外なキャリアの可能性を発見：</strong> 宇宙ビジネスやフードテック、地方創生など、思わぬところにあなたのスキルが活きるチャンスが。</li>
             </ul>
-            <p className="text-lg">
+            <p className="text-base md:text-lg">
               堅苦しさは一切なし。肩の力を抜いて参加できる、でも中身は本気の1日。「自分も何かできるかも」そんな小さな思いが、大きな一歩につながる瞬間を、ぜひ体感してください。
             </p>
           </div>
