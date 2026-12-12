@@ -490,10 +490,9 @@ export default function LandingPage() {
               <div className="bg-green-100 border-l-4 border-green-500 text-black-700 p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <Flag className="mr-2" />
-                  チケット販売中！
+                  かもめ会議2026チケット販売中
                 </p>
-                <p>かもめ会議2026</p>
-                <p>奮ってご参加ください</p>
+                <p>チケット購入後、セッション申込をお忘れなく！</p>
               </div>
 
               <h4 className="text-lg font-bold mb-2">購入済みチケットについて</h4>
