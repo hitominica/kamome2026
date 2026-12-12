@@ -444,8 +444,8 @@ export default function LandingPage() {
             <div className="space-y-4 relative">
               <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gray-300 transform -translate-x-1/2"></div>
               {schedule.map((item, index) => (
-                <div key={index} className={`bg-white p-4 rounded-lg shadow-md relative z-10 ${!item.sessions ? 'flex items-center' : ''}`}>
-                  <div className="flex justify-between items-center mb-2">
+                <div key={index} className="bg-white p-4 rounded-lg shadow-md relative z-10">
+                  <div className={`flex justify-between mb-2 ${!item.sessions ? 'items-center' : ''}`}>
                     <div>
                       <span className="text-xl font-bold">{item.startTime}-{item.endTime}</span>
                       {item.duration && <p className="text-sm text-gray-600">{item.duration}</p>}
