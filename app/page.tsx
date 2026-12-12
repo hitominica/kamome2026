@@ -518,7 +518,7 @@ export default function LandingPage() {
                 <a href="https://peatix.com"
                  target="_blank"
                  rel="noopener noreferrer"
-                className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-7 sm:px-8 py-3 rounded hover:opacity-50">
+                className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold w-full py-5 sm:px-8 py-3 rounded hover:opacity-50">
                   チケット購入
                 </a>
                 <a href="https://drive.google.com"
