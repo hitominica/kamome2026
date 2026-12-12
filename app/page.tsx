@@ -34,11 +34,11 @@ const HeroAnimation = () => {
       if (!waveRef.current) return;
       waveRef.current.animate([
         // フェードインと共に奥から始まる
-        { opacity: 0, transform: 'scale(0.9) translateY(20px)' },
+        { opacity: 0, transform: 'scale(0.9) translateY(22px)' },
         // 完全に見えて手前に
-        { opacity: 0.8, transform: 'scale(1) translateY(0px)' },
+        { opacity: 0.8, transform: 'scale(1) translateY(2px)' },
         // フェードアウトしながら更に手前に
-        { opacity: 0, transform: 'scale(1.1) translateY(-20px)' }
+        { opacity: 0, transform: 'scale(1.1) translateY(-8px)' }
       ], {
         duration: 3000,
         iterations: Infinity,
@@ -64,7 +64,7 @@ const HeroAnimation = () => {
       <img
         src="/bg.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 h-full w-full object-cover sm:object-contain"
         aria-hidden="true"
       />
       
@@ -73,7 +73,7 @@ const HeroAnimation = () => {
         ref={waveRef}
         src="/wave.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 h-full w-full object-cover sm:object-contain"
         aria-hidden="true"
       />
       
@@ -82,7 +82,7 @@ const HeroAnimation = () => {
         ref={cloudRef}
         src="/cloud.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 h-full w-full object-cover sm:object-contain"
         aria-hidden="true"
       />
       
@@ -91,7 +91,7 @@ const HeroAnimation = () => {
         ref={seagullRef}
         src="/seagull.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 h-full w-full object-cover sm:object-contain"
         aria-hidden="true"
       />
 
@@ -99,7 +99,7 @@ const HeroAnimation = () => {
       <img
         src="/top.png"
         alt=""
-        className="absolute inset-0 w-full h-full object-contain"
+        className="absolute inset-0 h-full w-full object-cover sm:object-contain"
         aria-hidden="true"
       />
     </div>
@@ -109,7 +109,7 @@ const HeroAnimation = () => {
 
 const HeroSection = () => {
   return (
-    <div className="hero-section relative h-[calc(100vh-4rem)] sm:h-[calc(100vh-6rem)] overflow-hidden bg-white">
+    <div className="hero-section relative mx-auto aspect-[9/7] md:aspect-auto h-auto md:h-[600px] w-full max-w-[1800px] overflow-hidden bg-white">
       <HeroAnimation />
     </div>
   );
@@ -132,16 +132,21 @@ const FloatingHeader = () => {
   }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-24"> {/* 高さを明示的に指定 */}
+    <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-20"> {/* 高さを明示的に指定 */}
       <div className="bg-white shadow-md h-full">
-        <div className="container mx-auto px-4 py-4 flex justify-between items-center max-w-6xl h-full">
-          <div className={`w-48 h-20 transition-opacity duration-300 ${showLogo ? 'opacity-100' : 'opacity-0'}`}>
+        <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
+          <div
+  className={`h-full flex items-center -ml-4 sm:ml-0 transition-opacity duration-300 ${
+    showLogo ? 'opacity-100' : 'opacity-0'
+  }`}
+>
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
-              alt="かもめ会議 2024 ロゴ"
-              width={192}
-              height={80}
+              alt="かもめ会議 ロゴ"
+              width={144}
+              height={60}
               priority
+              className="block h-auto w-48 object-contain"
             />
           </div>
           <nav>
@@ -412,7 +417,7 @@ export default function LandingPage() {
   return (
     <div className="min-h-screen bg-[#79a7b6] text-[#545454] font-sans">
       <FloatingHeader />
-      <main className="mt-16 sm:mt-24">
+      <main className="mt-16 sm:mt-20">
         <HeroSection />
         <section id="about" className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
