@@ -327,7 +327,8 @@ const schedule = [
   },
   { startTime: '16:30', endTime: '16:45', event: '休憩', type: 'simple' }, 
   { startTime: '16:45', endTime: '17:15', event: 'クロージング /\nディスカッション', type: 'simple' }, 
-  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト（懇親会）\n※希望者のみ', type: 'simple' }
+  { startTime: '17:15', endTime: '18:00', event: '終了\n（希望者のみ移動）', type: 'simple' }, 
+  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト（懇親会）', type: 'simple' }
 ];
 
 type Speaker = {
@@ -492,7 +493,7 @@ export default function LandingPage() {
                   <Flag className="mr-2" />
                   チケット販売中
                 </p>
-                <p>チケット購入後、セッション申込をお忘れなく！</p>
+                <p>チケット購入後、セッション申し込みをお忘れなく！</p>
               </div>
 
               {/*完売したときのメッセージ
