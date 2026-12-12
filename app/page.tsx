@@ -134,7 +134,7 @@ const FloatingHeader = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-20"> {/* 高さを明示的に指定 */}
       <div className="bg-white shadow-md h-full">
-        <div className="container mx-auto px-3 sm:px-4 py-0 flex justify-between items-center max-w-6xl h-full">
+        <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
           <div
   className={`h-full flex items-center -ml-4 sm:ml-0 transition-opacity duration-300 ${
     showLogo ? 'opacity-100' : 'opacity-0'
@@ -150,7 +150,7 @@ const FloatingHeader = () => {
             />
           </div>
           <nav>
-            <ul className="flex space-x-2 sm:space-x-6">
+            <ul className="flex space-x-0 sm:space-x-6">
               <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
               <li><a href="#registration" className="hover:text-[#ffde59]">参加申し込み</a></li>
             </ul>
