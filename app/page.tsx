@@ -136,7 +136,7 @@ const FloatingHeader = () => {
       <div className="bg-white shadow-md h-full">
         <div className="container mx-auto px-4 py-0 flex justify-end items-center max-w-6xl h-full relative">
           <div
-  className={`absolute left-0 h-full flex items-center -ml-4 sm:ml-0 transition-opacity duration-300 ${
+  className={`absolute left-0 h-full flex items-center transition-opacity duration-300 ${
     showLogo ? 'opacity-100' : 'opacity-0'
   }`}
 >
@@ -146,11 +146,11 @@ const FloatingHeader = () => {
               width={144}
               height={60}
               priority
-              className="block h-auto w-28 sm:w-48 object-contain"
+              className="block h-auto w-32 sm:w-48 object-contain"
             />
           </div>
           <nav>
-            <ul className="flex gap-3 sm:gap-8 whitespace-nowrap">
+            <ul className="w-32 sm:w-auto">
               <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
               <li><a href="#registration" className="hover:text-[#ffde59]">参加申し込み</a></li>
             </ul>
