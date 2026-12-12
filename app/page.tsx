@@ -595,6 +595,8 @@ export default function LandingPage() {
                       className="block text-blue-600 hover:underline mb-2">
                       かもめ会議2024
                     </a>
+                  </div>
+                </div>
                 <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
                   <Image src="/archive2025.png"
                     alt="かもめ会議2025"
@@ -603,13 +605,14 @@ export default function LandingPage() {
                     className="w-28 h-20 object-cover rounded-lg"/>
                   <div>
                     <p className="font-bold mb-1">開催日時：2025年10月19日（日）</p>
-                <a href="https://kamome202510.vercel.app"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block text-blue-600 hover:underline">
-                  かもめ会議2025
-                </a>
-              </div>
+                    <a href="https://kamome202510.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-blue-600 hover:underline">
+                      かもめ会議2025
+                    </a>
+                  </div>
+                </div>
             </div>
           </div>
         </section>
