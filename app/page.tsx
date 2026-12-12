@@ -487,6 +487,7 @@ export default function LandingPage() {
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
+              {/*販売中のメッセージ*/}
               <div className="bg-green-100 border-l-4 border-green-500 text-black-700 p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <Flag className="mr-2" />
@@ -494,6 +495,17 @@ export default function LandingPage() {
                 </p>
                 <p>チケット購入後、セッション申込をお忘れなく！</p>
               </div>
+
+              {/*完売したときのメッセージ
+              <div className="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded-lg">
+                <p className="font-bold flex items-center">
+                  <AlertTriangle className="mr-2" />
+                  チケット完売のお知らせ
+                </p>
+                <p>多数のお申し込みをいただき誠にありがとうございます。</p>
+                <p>かもめ会議2026は全席完売となりました。</p>
+                <p>次回の開催をご期待ください。</p>
+                */}
 
               <h4 className="text-lg font-bold mb-2">購入済みチケットについて</h4>
               <p className="mb-4">受付完了後のキャンセル・返金はできません。ただし、チケットの譲渡は可能です。 </p>
