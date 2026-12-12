@@ -146,11 +146,11 @@ const FloatingHeader = () => {
               width={144}
               height={60}
               priority
-              className="block h-auto w-48 object-contain"
+              className="block h-auto w-28 sm:w-48 object-contain"
             />
           </div>
           <nav>
-            <ul className="flex space-x-0 sm:space-x-6">
+            <ul className="flex gap-3 sm:gap-8 whitespace-nowrap">
               <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
               <li><a href="#registration" className="hover:text-[#ffde59]">参加申し込み</a></li>
             </ul>
