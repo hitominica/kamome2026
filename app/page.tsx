@@ -482,7 +482,7 @@ export default function LandingPage() {
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
-              <div className="bg-green-100 border-l-4 border-green-500 text-black-700 p-4 mb-6 rounded-lg">
+              <div className="bg-green-100 border-l-4 border-green-500 text-[#545454] p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <Flag className="mr-2" />
                   チケット販売中
@@ -518,13 +518,13 @@ export default function LandingPage() {
                 <a href="https://peatix.com"
                  target="_blank"
                  rel="noopener noreferrer"
-                className="bg-[#ffde59] text-black font-bold px-4 py-2 rounded hover:opacity-80">
+                className="bg-[#ffde59] text-[#545454] font-bold px-4 py-2 rounded hover:opacity-50">
                   チケット購入
                 </a>
                 <a href="https://drive.google.com/drive/folders/11Z6C1Fe4oHQB1hWgcWKabnV2bb0kOPKI"
                  target="_blank"
                  rel="noopener noreferrer"
-                className="bg-[#ffde59] text-black font-bold px-4 py-2 rounded hover:opacity-80">
+                className="bg-[#ffde59] text-[#545454] font-bold px-4 py-2 rounded hover:opacity-50">
                   セッション申し込み
                 </a>
               </div>
