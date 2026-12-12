@@ -585,9 +585,9 @@ export default function LandingPage() {
                   <div className="flex flex-col sm:flex-row items-center gap-4 mb-6">
                   <Image src="/archive2024.png"
                     alt="かもめ会議2024"
-                    width={180}
-                    height={120}
-                    className="w-40 h-28 object-cover rounded-lg"/>
+                    width={240}
+                    height={160}
+                    className="w-48 h-36 sm:w-44 sm:h-32 object-cover rounded-lg"/>
                   <div>
                     <p className="font-bold mb-1">開催日時：2024年11月10日（日）</p>
                     <a href="https://kamome2024.vercel.app"
@@ -601,9 +601,9 @@ export default function LandingPage() {
                 <div className="flex flex-col sm:flex-row items-center gap-4 mb-6">
                   <Image src="/archive2025.png"
                     alt="かもめ会議2025"
-                    width={180}
-                    height={120}
-                    className="w-40 h-28 object-cover rounded-lg"/>
+                    width={240}
+                    height={160}
+                    className="w-48 h-36 sm:w-44 sm:h-32 object-cover rounded-lg"/>
                   <div>
                     <p className="font-bold mb-1">開催日時：2025年10月19日（日）</p>
                     <a href="https://kamome202510.vercel.app"
