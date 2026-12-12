@@ -438,7 +438,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="timetable" className="py-12 md:py-20 bg-[#f4f4f4]">
+        <section id="timetable" className="pt-10 pb-12 md:pt-16 md:pb-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">TIME TABLE</h2>
             <div className="space-y-4 relative">
@@ -477,7 +477,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="registration" className="py-12 md:py-20 bg-white">
+        <section id="registration" className="pt-10 pb-12 md:pt-16 md:pb-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 pb-8 rounded-lg shadow-md mb-8">
@@ -533,7 +533,7 @@ export default function LandingPage() {
 
           </section>
 
-        <section className="py-12 md:py-20 bg-[#f4f4f4]">
+        <section className="pt-10 pb-12 md:pt-16 md:pb-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">開催概要</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -560,7 +560,7 @@ export default function LandingPage() {
                 </h3>
                 <p className="mb-2">JR横浜駅 北改札口、きた西口出口を出て左／徒歩5分</p>
                 <p className="mb-2">JR横浜タワー内に14Fへの直通エレベーターはございませんので、12Fで13-21F行きエレベーターまたはエスカレーターにお乗り換えいただき、14Fまでお越しください。</p>
-                <a href="https://mba.globis.ac.jp/inquiry/#yokohama" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
+                <a href="https://mba.globis.ac.jp/access/#yokohama" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">
                   詳細なアクセス情報はこちら
                 </a>
               </div>
