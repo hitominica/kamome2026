@@ -576,7 +576,7 @@ export default function LandingPage() {
               </div>
             </div>
             <div className="grid grid-cols-1 gap-8">
-              <div className="bg-white p-6 rounded-lg shadow-md mt-8">
+              <div className="bg-white p-6 pb-8 rounded-lg shadow-md mt-8">
                 <h3 className="text-xl font-bold mb-8 flex items-center">
                   <Flag className="mr-2" />
                   アーカイブ
