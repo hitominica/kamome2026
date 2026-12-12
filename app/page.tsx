@@ -480,7 +480,7 @@ export default function LandingPage() {
         <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
-            <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
+            <div className="bg-[#f4f4f4] p-6 pb-8 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
               <div className="bg-green-100 border-l-4 border-green-500 text-[#545454] p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
@@ -573,6 +573,48 @@ export default function LandingPage() {
                 <a href="https://www.facebook.com/groups/gyac.yokohama" target="_blank" rel="noopener noreferrer" className="inline-block">
                   <Facebook className="w-6 h-6 text-[#545454] hover:text-[#ffde59]" />
                 </a>
+              </div>
+            </div>
+            <div className="grid grid-cols-1 gap-8">
+              <div className="bg-white p-6 pb-8 rounded-lg shadow-md mt-8">
+                <h3 className="text-xl font-bold mb-8 flex items-center">
+                  <Flag className="mr-2" />
+                  アーカイブ
+                </h3>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div className="flex flex-col sm:flex-row items-center gap-4 mb-2">
+                  <Image src="/archive2024.png"
+                    alt="かもめ会議2024"
+                    width={240}
+                    height={160}
+                    className="w-64 h-auto sm:w-44 object-contain rounded-lg"/>
+                  <div>
+                    <p className="font-bold mb-1">開催日時：2024年11月10日（日）</p>
+                    <a href="https://kamome2024.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-blue-600 hover:underline mb-2">
+                      かもめ会議2024
+                    </a>
+                  </div>
+                </div>
+                <div className="flex flex-col sm:flex-row items-center gap-4 mb-2">
+                  <Image src="/archive2025.png"
+                    alt="かもめ会議2025"
+                    width={240}
+                    height={160}
+                    className="w-64 h-auto sm:w-44 object-contain rounded-lg"/>
+                  <div>
+                    <p className="font-bold mb-1">開催日時：2025年10月19日（日）</p>
+                    <a href="https://kamome202510.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-blue-600 hover:underline">
+                      かもめ会議2025
+                    </a>
+                  </div>
+                </div>
+                </div>
               </div>
             </div>
           </div>
