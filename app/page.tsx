@@ -515,12 +515,18 @@ export default function LandingPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4 mt-6">
-                <button className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed" disabled>
+                <a href="https://peatix.com"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                className="bg-[#ffde59] text-black font-bold px-4 py-2 rounded hover:opacity-80">
                   チケット購入
-                </button>
-                <button className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed" disabled>
+                </a>
+                <a href="https://drive.google.com/drive/folders/11Z6C1Fe4oHQB1hWgcWKabnV2bb0kOPKI"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                className="bg-[#ffde59] text-black font-bold px-4 py-2 rounded hover:opacity-80">
                   セッション申し込み
-                </button>
+                </a>
               </div>
             </div>
           </div>
