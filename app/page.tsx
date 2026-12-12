@@ -362,7 +362,7 @@ const EventPopup: React.FC<EventPopupProps> = ({ session, eventType, startTime, 
               満員御礼
             </span>
           )}
-          <h3 className="text-xl font-bold mb-2 break-words whitespace-pre-line">{session.title}</h3>
+          <h3 className="text-lg font-bold mb-2 break-words whitespace-pre-line">{session.title}</h3>
           <p className="text-sm text-gray-600">{session.speakers.map(speaker => speaker.name).join(' / ')}</p>
           <div className="absolute bottom-0 right-0 w-0 h-0 border-l-[40px] border-l-transparent border-b-[40px] border-b-[#79a7b6] rounded-br-lg"></div>
           <ExternalLink className="absolute bottom-[5px] right-[5px] w-3.5 h-3.5 text-white z-10" />
@@ -384,7 +384,7 @@ const EventPopup: React.FC<EventPopupProps> = ({ session, eventType, startTime, 
               ※ こちらの分科会は満員につき締切となりました。ご了承ください。
             </p>
           )}
-          <p className="mb-4 whitespace-pre-line">{session.description}</p>
+          <p className="text-sm mb-4 whitespace-pre-line">{session.description}</p>
           <div className="space-y-2">
             {session.speakers.map((speaker, speakerIndex) => (
               <div key={speakerIndex} className="flex items-center bg-[#79a7b6] text-white p-2 rounded-lg">
