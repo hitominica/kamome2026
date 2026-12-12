@@ -422,7 +422,7 @@ export default function LandingPage() {
         <section id="about" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">ABOUT</h2>
-            <div className="mb-4 md:mb-8">
+            <div className="mb-3 md:mb-8">
               <h3 className="text-2xl md:text-3xl font-bold text-[#79a7b6] text-center mb-6">
                 参加者全員が1歩踏み出す<br className="md:hidden" />きっかけを、ヨコハマから
               </h3>
@@ -484,16 +484,15 @@ export default function LandingPage() {
         <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
-            <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
+            <div className="bg-[#79a7b6] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
               <div className="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <AlertTriangle className="mr-2" />
-                  チケット完売のお知らせ
+                  チケット販売中
                 </p>
-                <p>多数のお申し込みをいただき誠にありがとうございます。</p>
-                <p>かもめ会議2024は全席完売となりました。</p>
-                <p>次回の開催をご期待ください。</p>
+                <p>かもめ会議2026</p>
+                <p>奮ってご参加ください！</p>
               </div>
 
               <h4 className="text-lg font-bold mb-2">購入済みチケットについて</h4>
@@ -531,7 +530,7 @@ export default function LandingPage() {
                   <Calendar className="mr-2" />
                   開催日時
                 </h3>
-                <p className="mb-2">2024年11月10日（日）</p>
+                <p className="mb-2">2027年2月28日（日）</p>
                 <p>10:00-17:15 (受付開始 09:30)</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md">
