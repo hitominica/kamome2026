@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
-import { Calendar, MapPin, ExternalLink, Facebook, Building2, User, AlertTriangle } from 'lucide-react'
+import { Calendar, MapPin, ExternalLink, Facebook, Building2, User, Flag } from 'lucide-react'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
 
 const HeroAnimation = () => {
@@ -134,26 +134,20 @@ const FloatingHeader = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 h-16 sm:h-20"> {/* 高さを明示的に指定 */}
       <div className="bg-white shadow-md h-full">
-        <div className="container mx-auto px-4 py-0 flex justify-between items-center max-w-6xl h-full">
-          <div
-  className={`h-full flex items-center -ml-4 sm:ml-0 transition-opacity duration-300 ${
-    showLogo ? 'opacity-100' : 'opacity-0'
-  }`}
->
+        <div className="container mx-auto px-4 py-0 flex justify-end items-center max-w-6xl h-full relative">
+          <div className={`absolute left-0 h-full flex items-center transition-opacity duration-300 ${showLogo ? 'opacity-100' : 'opacity-0'}`}>
             <Image
               src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
               alt="かもめ会議 ロゴ"
               width={144}
               height={60}
               priority
-              className="block h-auto w-48 object-contain"
             />
           </div>
-          <nav>
+          <nav className="w-[136px] sm:w-[196px]">
             <ul className="flex space-x-6">
-              <li><a href="#about" className="hover:text-[#ffde59]">ABOUT</a></li>
-              <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
-              <li><a href="#registration" className="hover:text-[#ffde59]">参加申し込み</a></li>
+              <li><a href="#timetable" className="hover:text-[#ffde59]">TIME <br className="md:hidden" />TABLE</a></li>
+              <li><a href="#registration" className="hover:text-[#ffde59]">参加<br className="md:hidden" />申し込み</a></li>
             </ul>
           </nav>
         </div>
@@ -325,8 +319,10 @@ const schedule = [
       }
     ]
   },
-  { startTime: '16:30', endTime: '16:45', event: '休憩', type: 'simple' },
-  { startTime: '16:45', endTime: '17:15', event: 'クロージング /\nディスカッション', type: 'simple' }
+  { startTime: '16:30', endTime: '16:45', event: '休憩', type: 'simple' }, 
+  { startTime: '16:45', endTime: '17:15', event: 'クロージング /\nディスカッション', type: 'simple' }, 
+  { startTime: '17:15', endTime: '18:00', event: '終了（移動）', type: 'simple' }, 
+  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト（懇親会）\n※希望者のみ', type: 'simple' }
 ];
 
 type Speaker = {
@@ -366,7 +362,7 @@ const EventPopup: React.FC<EventPopupProps> = ({ session, eventType, startTime, 
               満員御礼
             </span>
           )}
-          <h3 className="text-xl font-bold mb-2 break-words whitespace-pre-line">{session.title}</h3>
+          <h3 className="text-lg sm:text-xl font-bold mb-2 break-words whitespace-pre-line">{session.title}</h3>
           <p className="text-sm text-gray-600">{session.speakers.map(speaker => speaker.name).join(' / ')}</p>
           <div className="absolute bottom-0 right-0 w-0 h-0 border-l-[40px] border-l-transparent border-b-[40px] border-b-[#79a7b6] rounded-br-lg"></div>
           <ExternalLink className="absolute bottom-[5px] right-[5px] w-3.5 h-3.5 text-white z-10" />
@@ -382,13 +378,13 @@ const EventPopup: React.FC<EventPopupProps> = ({ session, eventType, startTime, 
           </div>
         </DialogHeader>
         <div className="mt-4 bg-gray-100 p-4 rounded-lg">
-          <DialogTitle className="text-xl font-bold mb-4 whitespace-pre-line">{session.title}</DialogTitle>
+          <DialogTitle className="text-lg sm:text-xl font-bold mb-4 whitespace-pre-line">{session.title}</DialogTitle>
           {session.soldOut && (
             <p className="mb-4 text-red-500 font-bold">
               ※ こちらの分科会は満員につき締切となりました。ご了承ください。
             </p>
           )}
-          <p className="mb-4 whitespace-pre-line">{session.description}</p>
+          <p className="text-sm mb-4 whitespace-pre-line">{session.description}</p>
           <div className="space-y-2">
             {session.speakers.map((speaker, speakerIndex) => (
               <div key={speakerIndex} className="flex items-center bg-[#79a7b6] text-white p-2 rounded-lg">
@@ -419,15 +415,15 @@ export default function LandingPage() {
       <FloatingHeader />
       <main className="mt-16 sm:mt-20">
         <HeroSection />
-        <section id="about" className="py-20 bg-white">
+        <section id="about" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">ABOUT</h2>
-            <div className="mb-8">
-              <h3 className="text-3xl font-bold text-[#79a7b6] text-center mb-6">
-                参加者全員が1歩踏み出すきっかけを、ヨコハマから
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">ABOUT</h2>
+            <div className="mb-3 md:mb-8">
+              <h3 className="text-2xl md:text-3xl font-bold text-[#79a7b6] text-center mb-6">
+                参加者全員が1歩踏み出す<br className="md:hidden" />きっかけを、ヨコハマから
               </h3>
             </div>
-            <p className="text-lg mb-6">
+            <p className="text-base md:text-lg mb-6">
               かもめ会議とはグロービス経営大学院の公認クラブであるグロービス横浜活性化クラブ(GYAC)が主催する、単科生・本科生・卒業生のためのビジネスカンファレンスです。
             </p>
             <ul className="list-disc pl-6 mb-6 space-y-2">
@@ -436,15 +432,15 @@ export default function LandingPage() {
               <li><strong>未来を創る仲間と出会う：</strong> 「ヨコハマ未来創造会議」のような、次世代を担う若者たちの斬新な発想に触れ、刺激を得る。</li>
               <li><strong>意外なキャリアの可能性を発見：</strong> 宇宙ビジネスやフードテック、地方創生など、思わぬところにあなたのスキルが活きるチャンスが。</li>
             </ul>
-            <p className="text-lg">
+            <p className="text-base md:text-lg">
               堅苦しさは一切なし。肩の力を抜いて参加できる、でも中身は本気の1日。「自分も何かできるかも」そんな小さな思いが、大きな一歩につながる瞬間を、ぜひ体感してください。
             </p>
           </div>
         </section>
 
-        <section id="timetable" className="py-20 bg-[#f4f4f4]">
+        <section id="timetable" className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">TIME TABLE</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">TIME TABLE</h2>
             <div className="space-y-4 relative">
               <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gray-300 transform -translate-x-1/2"></div>
               {schedule.map((item, index) => (
@@ -481,20 +477,29 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="registration" className="py-20 bg-white">
+        <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">参加申し込み</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
+              <div className="bg-green-100 border-l-4 border-green-500 text-[#545454] p-4 mb-6 rounded-lg">
+                <p className="font-bold flex items-center">
+                  <Flag className="mr-2" />
+                  チケット販売中
+                </p>
+                <p>チケット購入後、セッション申し込みをお忘れなく！</p>
+              </div>
+
+              {/*完売したときのメッセージ
               <div className="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <AlertTriangle className="mr-2" />
                   チケット完売のお知らせ
                 </p>
                 <p>多数のお申し込みをいただき誠にありがとうございます。</p>
-                <p>かもめ会議2024は全席完売となりました。</p>
+                <p>かもめ会議2026は全席完売となりました。</p>
                 <p>次回の開催をご期待ください。</p>
-              </div>
+                */}
 
               <h4 className="text-lg font-bold mb-2">購入済みチケットについて</h4>
               <p className="mb-4">受付完了後のキャンセル・返金はできません。ただし、チケットの譲渡は可能です。 </p>
@@ -510,28 +515,34 @@ export default function LandingPage() {
               </p>
 
               <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4 mt-6">
-                <button className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed" disabled>
+                <a href="https://peatix.com"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-6 sm:py-3 rounded hover:opacity-50">
                   チケット購入
-                </button>
-                <button className="bg-gray-400 text-white px-4 py-2 rounded cursor-not-allowed" disabled>
+                </a>
+                <a href="https://drive.google.com"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                className="bg-[#ffde59] text-[#545454] text-2xl md:text-3xl px-8 py-3 rounded hover:opacity-50">
                   セッション申し込み
-                </button>
+                </a>
               </div>
             </div>
           </div>
 
           </section>
 
-        <section className="py-20 bg-[#f4f4f4]">
+        <section className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">開催概要</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">開催概要</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-md">
                 <h3 className="text-xl font-bold mb-4 flex items-center">
                   <Calendar className="mr-2" />
                   開催日時
                 </h3>
-                <p className="mb-2">2024年11月10日（日）</p>
+                <p className="mb-2">2027年2月28日（日）</p>
                 <p>10:00-17:15 (受付開始 09:30)</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-md">
@@ -574,7 +585,7 @@ export default function LandingPage() {
             <p>
               お問い合わせ: <a href="mailto:kamome_2024.stu@globis.ac.jp" className="hover:underline">kamome_2024.stu@globis.ac.jp</a>
             </p>
-            <p className="mt-4">&copy; 2024 かもめ会議. All rights reserved.</p>
+            <p className="mt-4">&copy; 2026 かもめ会議. All rights reserved.</p>
           </div>
         </div>
       </footer>
