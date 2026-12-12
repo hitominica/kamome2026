@@ -480,7 +480,7 @@ export default function LandingPage() {
         <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
-            <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
+            <div className="bg-[#f4f4f4] p-6 pb-12 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
               <div className="bg-green-100 border-l-4 border-green-500 text-[#545454] p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
@@ -582,7 +582,7 @@ export default function LandingPage() {
                   アーカイブ
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="flex flex-col sm:flex-row items-center gap-4 mb-3">
+                  <div className="flex flex-col sm:flex-row items-center gap-4 mb-2">
                   <Image src="/archive2024.png"
                     alt="かもめ会議2024"
                     width={240}
@@ -598,7 +598,7 @@ export default function LandingPage() {
                     </a>
                   </div>
                 </div>
-                <div className="flex flex-col sm:flex-row items-center gap-4 mb-3">
+                <div className="flex flex-col sm:flex-row items-center gap-4 mb-2">
                   <Image src="/archive2025.png"
                     alt="かもめ会議2025"
                     width={240}
