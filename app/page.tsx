@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { useState, useEffect, useRef } from 'react'
-import { Calendar, MapPin, ExternalLink, Facebook, Building2, User, AlertTriangle, Flag } from 'lucide-react'
+import { Calendar, MapPin, ExternalLink, Facebook, Building2, User, Flag } from 'lucide-react'
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog"
 
 const HeroAnimation = () => {
@@ -487,7 +487,6 @@ export default function LandingPage() {
             <h2 className="text-2xl md:text-3xl font-bold mb-4 md:mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
-              {/*販売中のメッセージ*/}
               <div className="bg-green-100 border-l-4 border-green-500 text-black-700 p-4 mb-6 rounded-lg">
                 <p className="font-bold flex items-center">
                   <Flag className="mr-2" />
