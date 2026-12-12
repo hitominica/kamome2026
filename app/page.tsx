@@ -419,7 +419,7 @@ export default function LandingPage() {
       <FloatingHeader />
       <main className="mt-16 sm:mt-20">
         <HeroSection />
-        <section id="about" className="py-20 bg-white">
+        <section id="about" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">ABOUT</h2>
             <div className="mb-8">
@@ -442,7 +442,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="timetable" className="py-20 bg-[#f4f4f4]">
+        <section id="timetable" className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">TIME TABLE</h2>
             <div className="space-y-4 relative">
@@ -481,7 +481,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="registration" className="py-20 bg-white">
+        <section id="registration" className="py-12 md:py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
@@ -522,7 +522,7 @@ export default function LandingPage() {
 
           </section>
 
-        <section className="py-20 bg-[#f4f4f4]">
+        <section className="py-12 md:py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">開催概要</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
