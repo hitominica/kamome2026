@@ -149,8 +149,8 @@ const FloatingHeader = () => {
               className="block h-auto w-32 sm:w-48 object-contain"
             />
           </div>
-          <nav>
-            <ul className="w-100px sm:w-400px flex items-center justify-between whitespace-nowrap">
+          <nav className="w-210px sm:w-280px">
+            <ul className="flex items-center justify-between whitespace-nowrap">
               <li><a href="#timetable" className="hover:text-[#ffde59]">TIME TABLE</a></li>
               <li><a href="#registration" className="hover:text-[#ffde59]">参加申し込み</a></li>
             </ul>
