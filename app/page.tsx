@@ -421,7 +421,7 @@ export default function LandingPage() {
         <HeroSection />
         <section id="about" className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">ABOUT</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">ABOUT</h2>
             <div className="mb-8">
               <h3 className="text-3xl font-bold text-[#79a7b6] text-center mb-6">
                 参加者全員が1歩踏み出すきっかけを、ヨコハマから
@@ -444,7 +444,7 @@ export default function LandingPage() {
 
         <section id="timetable" className="py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">TIME TABLE</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">TIME TABLE</h2>
             <div className="space-y-4 relative">
               <div className="absolute left-1/2 top-0 bottom-0 w-px bg-gray-300 transform -translate-x-1/2"></div>
               {schedule.map((item, index) => (
@@ -483,7 +483,7 @@ export default function LandingPage() {
 
         <section id="registration" className="py-20 bg-white">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">参加申し込み</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">参加申し込み</h2>
             <div className="bg-[#f4f4f4] p-6 rounded-lg shadow-md mb-8">
               <h3 className="text-xl font-bold mb-4">申し込み状況</h3>
               <div className="bg-red-100 border-l-4 border-red-500 text-red-700 p-4 mb-6 rounded-lg">
@@ -524,7 +524,7 @@ export default function LandingPage() {
 
         <section className="py-20 bg-[#f4f4f4]">
           <div className="container mx-auto px-4 max-w-6xl">
-            <h2 className="text-3xl font-bold mb-8 text-center">開催概要</h2>
+            <h2 className="text-2xl md:text-3xl font-bold mb-8 text-center">開催概要</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div className="bg-white p-6 rounded-lg shadow-md">
                 <h3 className="text-xl font-bold mb-4 flex items-center">
@@ -574,7 +574,7 @@ export default function LandingPage() {
             <p>
               お問い合わせ: <a href="mailto:kamome_2024.stu@globis.ac.jp" className="hover:underline">kamome_2024.stu@globis.ac.jp</a>
             </p>
-            <p className="mt-4">&copy; 2024 かもめ会議. All rights reserved.</p>
+            <p className="mt-4">&copy; 2026 かもめ会議. All rights reserved.</p>
           </div>
         </div>
       </footer>
