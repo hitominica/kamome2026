@@ -581,7 +581,7 @@ export default function LandingPage() {
                   <Flag className="mr-2" />
                   アーカイブ
                 </h3>
-                <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
+                <div className="flex flex-row items-center gap-4 mb-6">
                   <Image src="/archive2024.png"
                     alt="かもめ会議2024"
                     width={120}
@@ -597,7 +597,7 @@ export default function LandingPage() {
                     </a>
                   </div>
                 </div>
-                <div className="flex flex-col md:flex-row items-center gap-4 mb-6">
+                <div className="flex flex-row items-center gap-4 mb-6">
                   <Image src="/archive2025.png"
                     alt="かもめ会議2025"
                     width={120}
