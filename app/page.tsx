@@ -137,8 +137,8 @@ const FloatingHeader = () => {
         <div className="container mx-auto px-4 py-0 flex justify-end items-center max-w-6xl h-full relative">
           <div className={`absolute left-0 h-full flex items-center transition-opacity duration-300 ${showLogo ? 'opacity-100' : 'opacity-0'}`}>
             <Image
-              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
-              alt="かもめ会議 ロゴ"
+              src="/kamome_logo_padding.png"
+              alt="かもめ会議2026 ロゴ"
               width={144}
               height={60}
               priority
