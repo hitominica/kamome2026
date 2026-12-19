@@ -137,8 +137,8 @@ const FloatingHeader = () => {
         <div className="container mx-auto px-4 py-0 flex justify-end items-center max-w-6xl h-full relative">
           <div className={`absolute left-0 h-full flex items-center transition-opacity duration-300 ${showLogo ? 'opacity-100' : 'opacity-0'}`}>
             <Image
-              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/kamome_logo_padding-VBJ3I4qnKZ8Fa7oZLYgwD1xvXWtFf8.png"
-              alt="かもめ会議 ロゴ"
+              src="/kamome_logo_padding.png"
+              alt="かもめ会議2026 ロゴ"
               width={144}
               height={60}
               priority
@@ -322,7 +322,7 @@ const schedule = [
   { startTime: '16:30', endTime: '16:45', event: '休憩', type: 'simple' }, 
   { startTime: '16:45', endTime: '17:15', event: 'クロージング /\nディスカッション', type: 'simple' }, 
   { startTime: '17:15', endTime: '18:00', event: '終了（移動）', type: 'simple' }, 
-  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト（懇親会）\n※希望者のみ', type: 'simple' }
+  { startTime: '18:00', endTime: '20:00', event: 'かもめナイト (懇親会)\n※希望者のみ', type: 'simple' }
 ];
 
 type Speaker = {
@@ -519,13 +519,13 @@ export default function LandingPage() {
                  target="_blank"
                  rel="noopener noreferrer"
                 className="bg-[#ff8383] text-white text-2xl md:text-3xl font-bold px-8 py-6 sm:py-3 rounded hover:opacity-50">
-                  チケット購入
+                  チケットを購入する
                 </a>
                 <a href="https://drive.google.com"
                  target="_blank"
                  rel="noopener noreferrer"
                 className="bg-[#ffde59] text-[#545454] text-2xl md:text-3xl px-8 py-3 rounded hover:opacity-50">
-                  セッション申し込み
+                  セッションを申し込む
                 </a>
               </div>
             </div>
